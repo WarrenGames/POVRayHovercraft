@@ -15,7 +15,7 @@
 	
 	Or you can use the macro:
 	HoverCraft_PlaceObject(AreFansTurning, Frame, FramesNumber, IsThereDirtOnFloater, Transform)
-		- With 'AreFansTurning' a boolean wether you want the two rear fans rotate or 
+		- With 'AreFansTurning' a boolean whether you want the two rear fans rotate or 
 			not ( 'true' or 'false' value to supply ).
 		- 'Frame' and FramesNumber are here for the animation of the rear fans.
 		- 'IsThereDirtOnFloater' a boolean to append some dirt on the 50 % top part of the floater.
